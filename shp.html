@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Amazon Style Store</title>
+<link rel="stylesheet" href="ecommerence.css">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <div class="logo">MyShop</div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <button onclick="searchProduct()"><i class='bx bx-search'></i></button>
+    </div>
+
+    <div class="cart-icon" onclick="toggleCart()">
+        <i class='bx bx-cart'></i>
+        <span id="cart-count">0</span>
+    </div>
+</header>
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products" id="productList">
+
+    <div class="product" data-name="shoes">
+        <span class="badge">30% OFF</span>
+        <img src="https://i.postimg.cc/8CmBZH5N/shoes.webp">
+        <h3>Running Shoes</h3>
+        <div class="rating">⭐⭐⭐⭐☆ (120)</div>
+        <p class="price">$50</p>
+        <button onclick="addToCart('Running Shoes',50)">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="jacket">
+        <span class="badge">15% OFF</span>
+        <img src="https://i.postimg.cc/76X9ZV8m/Screenshot_from_2022-06-03_18-45-12.png">
+        <h3>Winter Jacket</h3>
+        <div class="rating">⭐⭐⭐⭐⭐ (89)</div>
+        <p class="price">$80</p>
+        <button onclick="addToCart('Winter Jacket',80)">Add to Cart</button>
+    </div>
+
+    <div class="product" data-name="tshirt">
+        <span class="badge">20% OFF</span>
+        <img src="https://i.postimg.cc/fbnB2yfj/na1.png">
+        <h3>Casual T-Shirt</h3>
+        <div class="rating">⭐⭐⭐⭐☆ (45)</div>
+        <p class="price">$25</p>
+        <button onclick="addToCart('Casual T-Shirt',25)">Add to Cart</button>
+    </div>
+
+</section>
+
+<!-- ================= CART SIDEBAR ================= -->
+<div class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3 id="subtotal">Subtotal: $0</h3>
+    <button class="checkout">Checkout</button>
+</div>
+
+<script src="ecommerence.js"></script>
+</body>
+</html>

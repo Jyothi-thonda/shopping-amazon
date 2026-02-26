@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eaeded;
+}
+
+/* HEADER */
+.header{
+    background:#131921;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 5%;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.search-box{
+    display:flex;
+    width:40%;
+}
+
+.search-box input{
+    width:100%;
+    padding:8px;
+    border:none;
+}
+
+.search-box button{
+    background:#febd69;
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+}
+
+.cart-icon{
+    position:relative;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.cart-icon span{
+    position:absolute;
+    top:-8px;
+    right:-10px;
+    background:red;
+    color:white;
+    font-size:12px;
+    padding:3px 6px;
+    border-radius:50%;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px 5%;
+}
+
+.product{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    text-align:center;
+    position:relative;
+    transition:0.3s;
+}
+
+.product:hover{
+    transform:scale(1.05);
+}
+
+.product img{
+    width:100%;
+    height:200px;
+    object-fit:contain;
+}
+
+.price{
+    font-size:20px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.product button{
+    background:#ffd814;
+    border:1px solid #fcd200;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.product button:hover{
+    background:#f7ca00;
+}
+
+.badge{
+    position:absolute;
+    top:10px;
+    left:10px;
+    background:red;
+    color:white;
+    padding:5px 8px;
+    font-size:12px;
+    border-radius:4px;
+}
+
+/* CART */
+.cart{
+    position:fixed;
+    right:-350px;
+    top:0;
+    width:300px;
+    height:100%;
+    background:white;
+    padding:20px;
+    box-shadow:-2px 0 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.cart.active{
+    right:0;
+}
+
+.cart ul{
+    list-style:none;
+    margin:15px 0;
+}
+
+.cart li{
+    margin-bottom:10px;
+}
+
+.checkout{
+    width:100%;
+    padding:10px;
+    background:#ffd814;
+    border:none;
+    cursor:pointer;
+}
